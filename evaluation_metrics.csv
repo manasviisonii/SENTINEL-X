@@ -1,0 +1,6 @@
+type,TP,FP,FN,precision,recall,f1
+abandonment,0,6,0,0.0,0.0,0.0
+anomaly,0,0,21,0.0,0.0,0.0
+loitering,0,125,0,0.0,0.0,0.0
+unusual,0,15,0,0.0,0.0,0.0
+(macro),-,-,-,0.0,0.0,0.0
